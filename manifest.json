@@ -1,5 +1,5 @@
 {
-  "appVersion": "2.1.0",
+  "appVersion": "2.2.0",
   "appUrl": "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
-  "notes": "Build maker, auto builds for new accounts, auto-updates."
+  "notes": "New look, real build maker (point budget, takeover, anomaly), new accounts upgrade 3PT/Mid in the Plaza."
 }
