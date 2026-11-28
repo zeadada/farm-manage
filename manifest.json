@@ -1,0 +1,6 @@
+{
+  "appVersion": "2.1.0",
+  "appUrl": "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
+  "scriptUrl": "https://raw.githubusercontent.com/zeadada/farm-manage/main/Practical_RecFarm.lua",
+  "notes": "Build maker, auto builds for new accounts, auto-updates."
+}
