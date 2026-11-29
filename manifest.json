@@ -1,5 +1,5 @@
 {
-  "appVersion": "2.3.0",
-  "appUrl": "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
-  "notes": "Bulk add accounts: paste cookies, user:pass or user:pass:cookie lines (or load a .txt)."
+    "appVersion":  "2.3.1",
+    "appUrl":  "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
+    "notes":  "Low RAM mode (Settings, on by default): lowest graphics + memory-saving flags for every Roblox window. Turn it off to put everything back."
 }
