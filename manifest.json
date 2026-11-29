@@ -1,5 +1,5 @@
-{
-    "appVersion":  "2.3.2",
+﻿{
+    "appVersion":  "2.3.3",
     "appUrl":  "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
-    "notes":  "Pairs fix themselves before launching (one boostie + one booster per pair). Frozen clients restart after 20 s silence (teleports get 60 s)."
+    "notes":  "Potassium watch: signs Potassium back in with your saved login (potassium.json), reopens it if it closes or freezes. Roblox accounts can sign in again with a saved password when the cookie expires."
 }
