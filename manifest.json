@@ -1,5 +1,5 @@
 {
-    "appVersion":  "2.4.0",
+    "appVersion":  "2.4.1",
     "appUrl":  "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
-    "notes":  "Keys: the app now needs a key for this PC. Send your seller the PC code shown in the activate window. Also: smarter relaunch back-off, Low RAM mode turns off when the app closes."
+    "notes":  "New build list: 10 max-badge builds with real vertical and block, close shot at its minimum, dunks for bigs. Old game-preset picks now use the recommended pool."
 }
