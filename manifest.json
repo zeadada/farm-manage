@@ -1,5 +1,5 @@
 {
-    "appVersion":  "2.3.3",
+    "appVersion":  "2.4.0",
     "appUrl":  "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
-    "notes":  "Potassium watch: signs Potassium back in with your saved login (potassium.json), reopens it if it closes or freezes. Roblox accounts can sign in again with a saved password when the cookie expires."
+    "notes":  "Keys: the app now needs a key for this PC. Send your seller the PC code shown in the activate window. Also: smarter relaunch back-off, Low RAM mode turns off when the app closes."
 }
