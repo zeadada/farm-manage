@@ -1,5 +1,5 @@
 {
-    "appVersion":  "2.4.4",
+    "appVersion":  "2.4.5",
     "appUrl":  "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
-    "notes":  "Every build now shoots: Mid Range and 3PT maxed for each body, bigs included. Higher badge points across the list."
+    "notes":  "Fix: the app no longer asks for your key every time it opens (saving Settings was clearing it, and your Potassium login). Enter your key once more after this update."
 }
