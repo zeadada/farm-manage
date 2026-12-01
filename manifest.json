@@ -1,5 +1,5 @@
 {
-    "appVersion":  "2.4.5",
+    "appVersion":  "2.4.6",
     "appUrl":  "https://raw.githubusercontent.com/zeadada/farm-manage/main/ZiasHub-FarmManager-Setup.exe",
-    "notes":  "Fix: the app no longer asks for your key every time it opens (saving Settings was clearing it, and your Potassium login). Enter your key once more after this update."
+    "notes":  "Builds: no rebound or steal (points go to interior D), real defense on every build, shooting set to badge thresholds, no dunk points on bodies that cap under 73."
 }
